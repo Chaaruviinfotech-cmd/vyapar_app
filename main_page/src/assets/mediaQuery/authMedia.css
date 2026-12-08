@@ -1,0 +1,16 @@
+@media (max-width: 992px) {
+  .auth-card-register {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .auth-wrapper {
+    padding: 12px;
+  }
+
+  .auth-left-panel,
+  .auth-right-panel {
+    padding: 24px 20px;
+  }
+}

@@ -1,0 +1,6 @@
+@media (max-width: 768px) {
+  :root {
+    --sidebar-width: 200px;
+    --sidebar-collapsed-width: 60px;
+  }
+}

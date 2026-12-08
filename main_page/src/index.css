@@ -1,0 +1,73 @@
+/* ==========================================================================
+   GLOBAL CSS: Universal Reset, :root Variables, Body & Keyframe Animations
+   ========================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --sidebar-width: 230px;
+  --sidebar-collapsed-width: 70px;
+  --sidebar-current-width: var(--sidebar-width);
+  --header-height: 56px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Dynamic Light Blue & White Theme Colors */
+  --primary: #0284C7;
+  --primary-light: #38BDF8;
+  --primary-dark: #0369A1;
+  --primary-gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  --bg-gradient: linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 55%, #E0F2FE 100%);
+  --sidebar-gradient: linear-gradient(180deg, #FFFFFF 0%, #F0F9FF 100%);
+
+  --card-bg: #FFFFFF;
+  --input-bg: #F9FAFB;
+  --input-border: #D1D5DB;
+  --border-color: #BAE6FD;
+  --text-main: #0F172A;
+  --text-muted: #64748B;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 12.5px;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.auth-card-anim {
+  animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.float-icon-anim {
+  animation: floatSlow 3.5s ease-in-out infinite;
+}

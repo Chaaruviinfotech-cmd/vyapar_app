@@ -1,0 +1,7 @@
+@media (max-width: 768px) {
+  .vyapar-table th,
+  .vyapar-table td {
+    padding: 7px 8px;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output (installers, unpacked app)
+main_page/release/
+main_page/dist/
+
+# secrets
+.env
+backend/.env
+main_page/.env
+
+# WhatsApp login sessions
+backend/whatsapp_sessions/
+backend/.wwebjs_cache/
+
+# OS files
+.DS_Store
+
+# zip archive
+project.zip
