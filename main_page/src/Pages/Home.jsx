@@ -16,6 +16,7 @@ import BillGenerate from '../Components/BillGenerate';
 import ItemForm from '../Components/ItemForm';
 import CashBank from '../Components/CashBank';
 import Reports from '../Components/Reports';
+import SubMenuWorkspace from '../Components/SubMenuWorkspace';
 import Settings, { getSavedSettings, applyDesktopTheme } from './Settings';
 
 const API_BASE = 'http://localhost:5001/api';
@@ -432,6 +433,30 @@ function Home({ business = {}, onLogout = () => {} }) {
         {['bank_accounts', 'cash_in_hand', 'cheques', 'loan_accounts'].includes(activeTab) && <CashBank businessId={businessId} />}
         {activeTab === 'reports' && <Reports businessId={businessId} />}
         {activeTab === 'settings' && <Settings initialSubTab={settingsSubTab} business={business} onSettingsSaved={setAppSettings} />}
+        {[
+          'vyapar_network',
+          'estimate',
+          'payment_in',
+          'sale_order',
+          'sale_return',
+          'payment_out',
+          'expenses',
+          'purchase_order',
+          'purchase_return',
+          'google_profile',
+          'marketing_tools',
+          'wa_marketing',
+          'online_store',
+          'smart_ads',
+          'sync_share',
+          'auto_backup',
+          'backup_pc',
+          'restore_backup',
+          'import_items',
+          'barcode_gen',
+          'export_items',
+          'recycle_bin',
+        ].includes(activeTab) && <SubMenuWorkspace tabId={activeTab} />}
       </main>
 
       <WhatsAppModal
